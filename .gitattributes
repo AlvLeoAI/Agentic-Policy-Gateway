@@ -1,0 +1,2 @@
+# Preserve LF line endings on Markdown so published SHA-256 spec hashes remain valid across Linux/macOS/Windows clones
+*.md text eol=lf
